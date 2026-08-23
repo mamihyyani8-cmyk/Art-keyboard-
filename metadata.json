@@ -1,0 +1,6 @@
+{
+  "name": "Adi Roy Yani Art Keyboard",
+  "description": "Adi Roy Yani Art Keyboard - Ultimate Facemoji style custom keyboard with DIY Themes, Live Multilingual Translation, Smart Word Prediction & Suggestions, 35+ Unicode Fonts, Japanese Kaomoji, Emoji Art, and Gamer Tags.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
